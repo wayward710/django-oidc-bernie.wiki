@@ -37,4 +37,5 @@ You can visit the project at http://localhost:8000 .  To create users, log in to
 **References**
 
 [https://github.com/juanifioren/django-oidc-provider](https://github.com/juanifioren/django-oidc-provider)
+
 [https://github.com/pennersr/django-allauth](https://github.com/pennersr/django-allauth)
