@@ -4,11 +4,11 @@ The primary goal is to replace standard Django user/pass authentication with Dja
 
 To run the project, first create a virtual environment.  In Python 2.x, you do it like this:
 
-$ virtualenv project_env
+`$ virtualenv project_env`
 
 Then use your virtual environment.
 
-$ source project_env/bin/activate
+`$ source project_env/bin/activate`
 
 cd into the project directory 
 
@@ -33,3 +33,7 @@ Finally run server
 $ python manage.py runserver
 
 You can visit the project at http://localhost:8000 .  To create users, log in to the admin interface.  You should then be able to use the logins and passwords you created to log in.
+
+References
+[https://github.com/juanifioren/django-oidc-provider]
+[https://github.com/pennersr/django-allauth]
