@@ -14,26 +14,26 @@ cd into the project directory
 
 Then install the requirements.
 
-$ pip install -r requirements.txt
+`$ pip install -r requirements.txt`
 
 Set up the database
 
-$ python manage.py migrate
+`$ python manage.py migrate`
 
 Create RSA key
 
-$ python manage.py creatersakey
+`$ python manage.py creatersakey`
 
 Set up your admin account
 
-$ python manage.py createsuperuser
+`$ python manage.py createsuperuser`
 
 Finally run server
 
-$ python manage.py runserver
+`$ python manage.py runserver`
 
 You can visit the project at http://localhost:8000 .  To create users, log in to the admin interface.  You should then be able to use the logins and passwords you created to log in.
 
-References
+**References**
 [https://github.com/juanifioren/django-oidc-provider]
 [https://github.com/pennersr/django-allauth]
