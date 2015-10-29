@@ -1,1 +1,1 @@
-Welcome to the django-oidc-bernie wiki!
+Please see [https://github.com/wayward710/django-oidc-bernie/wiki/Django-OIDC-Authentication-Hub](https://github.com/wayward710/django-oidc-bernie/wiki/Django-OIDC-Authentication-Hub) for documentation
